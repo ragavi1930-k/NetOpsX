@@ -38,3 +38,11 @@ This project is a local network monitoring prototype. Monitoring results depend 
 
 ## Author
 Ragavi K
+
+## Dashboard Screenshots
+
+### Main Dashboard
+![Main Dashboard](dashboard.png)
+
+### Incident Management
+![Incident Management](incident-management.png)
